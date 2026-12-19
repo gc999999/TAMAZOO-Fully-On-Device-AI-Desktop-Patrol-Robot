@@ -1,0 +1,13 @@
+name: _dispatch_probe
+on:
+  workflow_dispatch:
+    inputs:
+      marker:
+        description: 'probe marker'
+        required: false
+        default: 'none'
+jobs:
+  ack:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ACK marker=${{ inputs.marker }}" >> "$GITHUB_STEP_SUMMARY"
