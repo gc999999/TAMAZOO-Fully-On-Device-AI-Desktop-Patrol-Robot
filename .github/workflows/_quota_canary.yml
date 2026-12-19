@@ -1,0 +1,8 @@
+name: _quota_canary
+on:
+  workflow_dispatch:
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "public canary ran"
